@@ -1,0 +1,69 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #d8c7c7;
+    padding: 10px;
+}
+body{
+    padding: 0px;
+    margin: 0px;
+}
+.ul {
+    display: flex;
+    list-style-type: none;
+    width: 270px;
+    justify-content: space-around;
+    /* gap: 10px; */
+}
+.logo{
+    text-align: center;
+    padding: 20px;
+}
+.college{
+    text-decoration: none;
+    margin: 20px;
+    font-weight: 600;
+}
+.active{
+    font-weight: bold;
+}
+.custom-active{
+    color: rgb(30, 104, 43);
+    font-weight: bolder;
+}
+.api{
+
+    display: flex;
+    /* justify-content: center; */
+    justify-content: space-around;
+    /* align-items: center; */
+    border: 1px solid;  
+}
+.userlist{
+    font-weight:lighter;
+    display: flex;
+    /* justify-content: center; */
+    justify-content: space-around;
+    border: 1px solid;
+    list-style: none;
+    margin:10px;
+}
+.userlist1
+{
+    list-style: none;
+     font-weight: bolder;
+    display: flex;
+    /* justify-content: center; */
+    justify-content: space-around;
+    border: 1px solid;
+    margin:10px;
+}
+.list{
+    margin: 10px;
+}
+.ul-list{
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+
+}
