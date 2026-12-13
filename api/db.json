@@ -1,0 +1,35 @@
+{
+  "users": [
+    {
+      "name": "Shahid Alam",
+      "age": "29",
+      "email": "ShahidAlam@gmail.com",
+      "id": "p1LScl408iM"
+    },
+    {
+      "name": "Arif",
+      "age": "26",
+      "email": "arif@gmail.com",
+      "id": "9DG9rRyh2d8"
+    },
+    {
+      "name": "Sana",
+      "age": "23",
+      "email": "sana1@gmail.com",
+      "id": "E5XAWRh7HRQ"
+    },
+    {
+      "name": "Neha",
+      "age": "23",
+      "email": "neha2gmail.com",
+      "id": "32or3iU2AuU"
+    },
+    {
+      "name": "Sanu",
+      "age": "19",
+      "email": "sanu123@gmail.com",
+      "id": "1caRcosR5XY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,26 @@
+import React,{useState,useContext} from 'react'
+import UserContext from '../context/Usercontext'
+
+function Login() {
+    const [password,setPassword]=useState("")
+    const [username,setUsername]=useState("")
+ 
+    //  i am done now i dont want to do anything i want to die that it 
+    const {setUser}=useContext(UserContext)
+
+    const handleSubmit=((e)=>{
+       e.preventDefault()
+       setUser({username,password})
+    })
+    
+  return (
+    <div>
+      <h2>Login</h2>
+      <input value={username} onChange={(e)=>setUsername(e.target.value)} type='text' placeholder='username'/>
+      <input value={password} onChange={(e)=>setPassword(e.target.value)} type='text' placeholder='password'/>
+      <button onClick={handleSubmit}>Submit</button>
+    </div>
+  )
+}
+
+export default Login
